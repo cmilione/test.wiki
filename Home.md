@@ -1,1 +1,1 @@
-Creacion de la wiki home
+Creación de la wiki home
